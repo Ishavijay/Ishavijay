@@ -11,8 +11,4 @@ I am Isha Vijay. I am an enthusiastic computer science student. I am currently p
 <img src="https://user-images.githubusercontent.com/74038190/212257468-1e9a91f1-b626-4baa-b15d-5c385dfa7ed2.gif" width="100">
 <img src="https://user-images.githubusercontent.com/74038190/212281775-b468df30-4edc-4bf8-a4ee-f52e1aaddc86.gif" width="100">
 
- ### 🏙️ My Coding Activity (Skyscraper Graph)
-
-[![Skyscraper Commit Graph](https://github-readme-activity-graph.vercel.app/graph?username=YOUR_USERNAME&theme=tokyo-night&area=true&hide_border=true)](https://github.com/Ashutosh00710/github-readme-activity-graph)
-
 </div>
